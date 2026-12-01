@@ -43,7 +43,7 @@
   onScroll();
 
   // Reveal-on-scroll
-  var revealables = document.querySelectorAll(".card, .steps li, .structure, .details, .contact-form");
+  var revealables = document.querySelectorAll(".card, .work-card, .steps li, .structure, .details, .contact-form");
   if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     revealables.forEach(function (el) { el.classList.add("reveal"); });
     var io = new IntersectionObserver(function (entries) {
