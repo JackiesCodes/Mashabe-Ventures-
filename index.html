@@ -8,11 +8,11 @@
   <meta property="og:title" content="Mashabe Ventures">
   <meta property="og:description" content="Botswana-registered software company building web apps, mobile apps and SaaS products.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#0b1220">
+  <meta name="theme-color" content="#fafafa">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -40,19 +40,24 @@
   <main id="main">
     <!-- HERO -->
     <section class="hero">
-      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <canvas class="hero-dots" aria-hidden="true"></canvas>
       <div class="container hero-inner">
         <p class="eyebrow">Software &amp; digital technology · Botswana</p>
-        <h1>Building and operating digital products <span class="accent">from Botswana</span> for the world.</h1>
-        <p class="lead">Mashabe Ventures designs, launches and runs public web applications, mobile apps and software-as-a-service products, serving local and international users.</p>
+        <h1><span class="muted">Building digital products</span><br>from Botswana, for the world.</h1>
+        <p class="lead">We design, launch and run public web applications, mobile apps and SaaS products for local and international users.</p>
         <div class="hero-actions">
-          <a href="#products" class="btn">What we build</a>
-          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+          <a href="#products" class="btn btn-glow">What we build</a>
+          <a href="#contact" class="btn btn-outline">Get in touch</a>
         </div>
-        <ul class="hero-tags" aria-label="Focus areas">
+      </div>
+      <div class="container">
+        <ul class="strip" aria-label="Focus areas">
           <li>Web applications</li>
           <li>Mobile apps</li>
-          <li>SaaS products</li>
+          <li>SaaS</li>
+          <li>Subscriptions</li>
+          <li>Payment gateways</li>
+          <li>App marketplaces</li>
         </ul>
       </div>
     </section>
@@ -62,7 +67,7 @@
       <div class="container split">
         <div>
           <p class="eyebrow">Overview</p>
-          <h2>A home for software products, from first launch to scale.</h2>
+          <h2><span class="muted">A home for software products,</span> from first launch to scale.</h2>
           <p>Mashabe Ventures Proprietary Limited is a Botswana-registered software and digital technology company. We build and operate public web applications, mobile apps and software-as-a-service (SaaS) products.</p>
           <p>The company acts as the parent holding and operating entity for our software intellectual property, domains and digital products. As each product launches, it is registered with CIPA as its own <em>"Trading As"</em> business name, giving every product a clear identity backed by one accountable company.</p>
         </div>
@@ -90,7 +95,7 @@
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">Products &amp; revenue streams</p>
-          <h2>What we build and how it sustains itself.</h2>
+          <h2><span class="muted">What we build</span> and how it sustains itself.</h2>
         </div>
         <div class="cards">
           <article class="card">
@@ -123,7 +128,7 @@
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">How we operate</p>
-          <h2>One company. Many products. A cycle of reinvestment.</h2>
+          <h2><span class="muted">One company. Many products.</span> A cycle of reinvestment.</h2>
         </div>
         <ol class="steps">
           <li>
@@ -155,7 +160,7 @@
       <div class="container split">
         <div>
           <p class="eyebrow">Company information</p>
-          <h2>Registered and accountable in Botswana.</h2>
+          <h2><span class="muted">Registered and accountable</span> in Botswana.</h2>
           <p>Mashabe Ventures is a private company registered with the Companies and Intellectual Property Authority (CIPA) and tax-registered with the Botswana Unified Revenue Service (BURS).</p>
         </div>
         <dl class="details">
@@ -173,7 +178,7 @@
       <div class="container split">
         <div>
           <p class="eyebrow">Contact</p>
-          <h2>Let's talk.</h2>
+          <h2><span class="muted">Have a question?</span> Let's talk.</h2>
           <p>Partnerships, product enquiries, customer support or anything else. Get in touch and we'll get back to you.</p>
           <ul class="contact-list">
             <li data-row="email">
@@ -212,7 +217,7 @@
             <label for="cf-message">Message</label>
             <textarea id="cf-message" name="message" rows="5" required></textarea>
           </div>
-          <button type="submit" class="btn btn-block">Send message</button>
+          <button type="submit" class="btn btn-glow btn-block">Send message</button>
           <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
