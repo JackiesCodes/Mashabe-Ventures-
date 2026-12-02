@@ -1,23 +1,36 @@
 # Mashabe Ventures — Company Website
 
-Static website for **Mashabe Ventures Proprietary Limited**, a Botswana-registered software and digital technology company.
+Marketing site for **Mashabe Ventures Proprietary Limited**.
 
-## Files
-- `index.html` — page content (Hero, Overview, Products & Revenue, How we operate, Company info, Contact)
-- `styles.css` — styling (responsive, mobile menu)
-- `script.js` — fills in company details, mobile nav, contact form
-- `config.js` — **edit this file** to set your company details
-- `assets/favicon.svg` — site icon
+**Stack:** Next.js 16 (App Router, static export) · React 19 · TypeScript (strict) · Tailwind CSS 4 · Geist fonts
 
-## Updating company details
-Open `config.js` and fill in the CIPA UIN, BURS TIN, email, phone and addresses.
-Any value left as `""` is hidden from the site automatically, so no placeholder text is ever shown to visitors.
+## Editing the content
+All text lives in **`src/content/site.ts`**: company details, products, projects, principles and stack.
+Set `email` and `phone` there; anything left as `""` is hidden from the site.
 
-The contact form opens the visitor's email app addressed to the `email` in `config.js`
-(no server needed). Set the email before going live.
+To add a project to *Our work*, put its icon in `public/work/` and add an entry to `projects`.
 
-## Preview locally
-Open `index.html` in a browser, or run `python3 -m http.server` and visit http://localhost:8000.
+## Develop
+```bash
+npm install
+npm run dev        # http://localhost:3000
+npm run typecheck  # TypeScript check
+npm run build      # static site written to out/
+```
 
-## Deploying
-It's plain HTML/CSS/JS, so it works on any static host: GitHub Pages, Netlify, Vercel or cPanel hosting.
+## Project layout
+```
+src/
+  app/          layout.tsx, page.tsx (all sections), globals.css (theme tokens), icon.svg
+  components/   Header, DotField (hero animation), ContactForm, RevealOnScroll, Icon, BrandMark
+  content/      site.ts — the site's content
+public/work/    project icons
+```
+
+## Contact form
+The form opens the visitor's email app addressed to `site.email`, so no server is needed.
+Set the email before going live.
+
+## Deploy
+- **Vercel:** import the repository. It is detected as Next.js automatically.
+- **Anywhere else** (GitHub Pages, Netlify, cPanel): run `npm run build` and upload the `out/` folder.
