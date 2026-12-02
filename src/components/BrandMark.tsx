@@ -1,23 +1,13 @@
-import { useId } from "react";
+/** Logo geometry (1024 grid). Shared with src/app/icon.svg and public/brand/*.svg. */
+export const LOGO_M = "M211 532 301 213 512 457 723 213 812 532 743 551 690 360 512 566 333 360 280 551z";
+export const LOGO_CHEVRON = "M225 662 267 606 512 784 757 606 799 662 512 873z";
 
-/** The geometry is shared with src/app/icon.svg and public/brand/*.svg. */
-export const LOGO_M = "M11 37V9h8.5L32 22.5 44.5 9H53v28h-7.5V21.5L32 35 18.5 21.5V37z";
-export const LOGO_CHEVRON = "M14 41.5l18 12 18-12";
-
-/** Mashabe Ventures logo: the M takes the current text colour; the chevron uses the site's glow gradient. */
-export function BrandMark({ className = "size-7" }: { className?: string }) {
-  const id = useId();
+/** Mashabe Ventures logo: the M takes the current text colour; the chevron is the site's muted grey. */
+export function BrandMark({ className = "h-7 w-auto" }: { className?: string }) {
   return (
-    <svg viewBox="6 4 52 54" aria-hidden="true" className={className}>
-      <defs>
-        <linearGradient id={id} x1="0" x2="1" y1="0" y2="0">
-          <stop offset="0" stopColor="#7c5cff" />
-          <stop offset="0.5" stopColor="#38bdf8" />
-          <stop offset="1" stopColor="#3ecf8e" />
-        </linearGradient>
-      </defs>
+    <svg viewBox="200 200 624 684" aria-hidden="true" className={className}>
       <path d={LOGO_M} fill="currentColor" />
-      <path d={LOGO_CHEVRON} fill="none" stroke={`url(#${id})`} strokeWidth="7.5" strokeLinecap="square" />
+      <path d={LOGO_CHEVRON} className="fill-muted" />
     </svg>
   );
 }
